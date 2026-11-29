@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+
+  /* DESIGN.md Brand & Surface Tokens */
+  --color-navy: #142D4E;
+  --color-navy-deep: #001835;
+  --color-navy-muted: #7E95BC;
+  --color-navy-tint: #EEF4FF;
+  --color-navy-container: #DEE9FB;
+  --color-navy-container-high: #D8E3F5;
+
+  --color-green: #27856C;
+  --color-green-deep: #006B55;
+  --color-green-tint: #98F1D3;
+  --color-green-fixed: #9BF4D6;
+
+  --color-gold: #F2B75B;
+  --color-gold-deep: #B37D22;
+  --color-gold-tint: #FFDDB0;
+
+  --color-canvas: #F4F6F8;
+  --color-surface-card: #FFFFFF;
+  --color-ink: #202B38;
+  --color-muted: #6B7280;
+  --color-border-subtle: #E2E8F0;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    background-color: #F4F6F8;
+    color: #202B38;
+  }
+
+  body {
+    margin: 0;
+    padding: 0;
+    background-color: #F4F6F8;
+    color: #202B38;
+    overflow-x: hidden;
+  }
+
+  /* Accessible keyboard focus ring per DESIGN.md */
+  :focus-visible {
+    outline: 2px solid #142D4E;
+    outline-offset: 2px;
+  }
+}
+
+/* DESIGN.md Level 1 & Level 2 Elevation Utilities */
+.card-elevation-1 {
+  background-color: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  box-shadow: 0 1px 3px rgba(20, 45, 78, 0.04), 0 4px 12px rgba(20, 45, 78, 0.03);
+  transition: transform 180ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 180ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.card-elevation-1-hover:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(20, 45, 78, 0.08), 0 2px 6px rgba(20, 45, 78, 0.04);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .card-elevation-1,
+  .card-elevation-1-hover:hover {
+    transition: none;
+    transform: none;
+  }
+}

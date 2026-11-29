@@ -1,0 +1,8 @@
+{
+  "name": "SKILLORA",
+  "description": "SKILLORA — Learn Skills. Build Confidence. Shape Your Future. Practical communication, career readiness, workplace, and leadership training.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
